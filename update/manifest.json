@@ -1,41 +1,41 @@
 {
- "kb_version": 3,
+ "kb_version": 4,
  "min_app_version": "0.7.0",
  "app_version": "0.8.0",
  "download_url": "https://github.com/ITGAI023/DMPdate/releases/latest",
- "notes": "知识库第 3 版：新增 0x20001 HYPERVISOR_ERROR",
- "date": "2026-11-19",
+ "notes": "知识库第 4 版：补充蓝牙枚举等微软组件，减少误报",
+ "date": "2026-12-10",
  "files": {
   "ai_sites.json": {
    "sha256": "a03b36dfc67455b935754f0081b2573b727b1a0c97ca5634f0e5c9773322f924",
    "size": 2881
   },
   "apps.json": {
-   "sha256": "19128e38fe41a660d51b0e9a437016aa1c50fa595d1bca2b05ad6929a0887f2a",
-   "size": 16788
+   "sha256": "aa4666de469e47f005de337289275924158e59083255b6387f6626082af023d6",
+   "size": 16684
   },
   "bugcheck.json": {
-   "sha256": "b435877f19df31f352f930a3cf0ba31bc2fb1326eddf5d8de65e94ec457b2d75",
-   "size": 25519
+   "sha256": "0bc0db9240d29d75f313577239c7de05b129c8fe4ff7f575cd79997778d5856c",
+   "size": 25430
   },
   "drivers.json": {
-   "sha256": "23c46fdc56181e9b0724a2d5616c1de738c3c3ec459144f42345c54b5a40114c",
-   "size": 21636
+   "sha256": "62b2522a2e4decc8af9438fd4d09ad2c58a75b673b2fa7d1e603285f9ab8c50d",
+   "size": 21620
   },
   "events.json": {
    "sha256": "fa0dd9d450e6c5cbd8863a4a44311998a3e6a1f019e9798682a7ea7e3dbcb047",
    "size": 1346
   },
   "findings.json": {
-   "sha256": "97cba505dcd2e35495df7caecd3867ea6d2c356ac4629e600159a3a27e20a181",
-   "size": 14803
+   "sha256": "33839e4400aeb4f97457453619aa12555c6ca5f8678ab5bad6968c35028bf68d",
+   "size": 14569
   },
   "inspect.json": {
    "sha256": "7bded112217d5960a4fd7dc7364412b214fed14c8aa31f525989e1499de521fc",
    "size": 1328
   },
   "version.json": {
-   "sha256": "f228806496b6706284646b73e5ad876d874d82be295a69e409275c1b7aefa610",
+   "sha256": "7829b024b6f089871f90ffca4b2ec976b7c59e4a38bfc1546f30bd31f02e606d",
    "size": 206
   }
  }

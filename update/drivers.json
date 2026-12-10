@@ -6,6 +6,7 @@
                 "afunix.sys", "http.sys", "ntfs.sys", "refs.sys", "fastfat.sys", "exfat.sys", "volmgr.sys", "volmgrx.sys", "volsnap.sys",
                 "partmgr.sys", "disk.sys", "classpnp.sys", "storport.sys", "stornvme.sys", "storahci.sys", "acpi.sys", "pci.sys",
                 "usbxhci.sys", "ucx01000.sys", "usbhub3.sys", "usbport.sys", "usbccgp.sys", "bthusb.sys", "bthport.sys", "hidclass.sys",
+                "bthenum.sys", "bthhfenum.sys", "bthmini.sys", "bthmodem.sys", "bthavrcp.sys", "btwaudio.sys", "btwavdt.sys", "btwl2cap.sys",
                 "hidusb.sys", "hidparse.sys", "kbdclass.sys", "mouclass.sys", "i8042prt.sys", "win32k.sys", "win32kbase.sys",
                 "win32kfull.sys", "cdd.dll", "wdnisdrv.sys", "wdfilter.sys", "wdboot.sys", "intelppm.sys", "amdppm.sys", "processr.sys",
                 "ndu.sys", "luafv.sys", "wof.sys", "fileinfo.sys", "bindflt.sys", "wcifs.sys", "cldflt.sys", "mup.sys", "rdbss.sys",
