@@ -1,10 +1,10 @@
 {
  "kb_version": 4,
  "min_app_version": "0.7.0",
- "app_version": "0.8.0",
+ "app_version": "0.9.0",
  "download_url": "https://github.com/ITGAI023/DMPdate/releases/latest",
- "notes": "知识库第 4 版：补充蓝牙枚举等微软组件，减少误报",
- "date": "2026-12-10",
+ "notes": "v0.9.0：置信度与分层报告、证据缺口、WinDbg 补充、服务端提速；知识库第 4 版",
+ "date": "2026-12-11",
  "files": {
   "ai_sites.json": {
    "sha256": "a03b36dfc67455b935754f0081b2573b727b1a0c97ca5634f0e5c9773322f924",
