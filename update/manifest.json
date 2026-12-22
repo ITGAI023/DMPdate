@@ -1,10 +1,10 @@
 {
  "kb_version": 4,
  "min_app_version": "0.7.0",
- "app_version": "0.10.0",
+ "app_version": "0.11.0",
  "download_url": "https://github.com/ITGAI023/DMPdate/releases/latest",
- "notes": "v0.10.0 只更新服务端（登录页自助注册与管理员审核、找回密码申请、账号管理补全、多管理员同时管理）；本地端和采集器功能无变化，可不更新",
- "date": "2026-12-21",
+ "notes": "桌面与网页诊断结论统一排版；技术版和客户版报告可打印；新增处理复查，修正显卡信息。",
+ "date": "2026-12-22",
  "files": {
   "ai_sites.json": {
    "sha256": "a03b36dfc67455b935754f0081b2573b727b1a0c97ca5634f0e5c9773322f924",
